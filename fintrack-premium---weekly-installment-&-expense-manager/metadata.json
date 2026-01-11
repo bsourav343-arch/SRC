@@ -1,0 +1,8 @@
+
+{
+  "name": "FinTrack Premium - Weekly Installment & Expense Manager",
+  "description": "A high-end installment tracking and expense management application with offline-first persistence and beautiful glassmorphism UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
